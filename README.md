@@ -1,198 +1,87 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F071A,40:1E1033,70:7C3AED,100:A855F7&text=TECHNOPATH&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Technology%20%7C%20Digital%20Marketing%20%7C%20Branding&descAlignY=60&animation=fadeIn" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=900&lines=Technology+%26+Digital+Marketing;Building+Stronger+Digital+Brands;Education+%7C+Strategy+%7C+Technology+%7C+Growth;Learn+%7C+Build+%7C+Grow+%7C+Improve" alt="Typing SVG" /><br><br>
-
-<a href="https://github.com/technopathir">
-<img src="https://komarev.com/ghpvc/?username=technopathir&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" />
-</a><a href="https://github.com/technopathir?tab=followers">
-  
-<img src="https://img.shields.io/github/followers/technopathir?label=FOLLOWERS&style=for-the-badge&logo=github&color=1E1033" />
-</a><a href="https://technoopath.ir/">
-<img src="https://img.shields.io/badge/WEBSITE-TECHNOPATH-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a></div>
-
-> whoami
-
-Name        : Technopath
-Founded     : Technology & Digital Marketing
-Founder     : Mobina Karimi
-Focus       : Digital Marketing • Branding • Technology
-Platforms   : Instagram • Telegram • YouTube • Aparat • Rubika
-Mission     : Building stronger digital brands through technology and strategy
-
-Technopath was founded with a foundation in computer science and technology education, but its vision extends beyond traditional computer education.
-
-Our primary focus is Digital Marketing and Branding, with an emphasis on building and growing brands across digital platforms.
-
-We believe successful digital growth is not the result of content alone.
-
-It requires:
-
-Clear Strategy • Audience Understanding • Consistent Execution • Strong Branding • Measurement • Optimization
-
-Technopath brings these disciplines together to create practical digital growth systems for businesses and personal brands.
-
-
-
-> current_focus
-
-focus:
-  - Digital Marketing
-  - Brand Strategy
-  - Social Media Marketing
-  - Content Strategy
-  - SEO
-  - Technology Education
-
-building:
-  - Educational Resources
-  - Technical GitHub Projects
-  - Digital Marketing Systems
-  - Branding Resources
-  - Networking Content
-  - Cybersecurity Content
-
-platforms:
-  - Instagram
-  - Telegram
-  - YouTube
-  - Aparat
-  - Rubika
-  - Website
-  - GitHub
-
-
-
-> founder
-
-👩‍💻 Mobina Karimi
-
-Founder & Manager of Technopath
-
-Mobina Karimi is the Founder and Manager of Technopath, with more than four years of professional experience in Digital Marketing and Branding.
-
-She ranked 22nd nationally in the 2025 Iranian Software Engineering entrance examination and currently studies Software Engineering at Shariaty Technical College in Tehran.
-
-Her background combines technology and digital marketing, allowing her to approach marketing from both a creative and technical perspective.
-
-Her work focuses on:
-
-- Digital Marketing Strategy
-- Branding
-- Content Strategy
-- Campaign Management
-- Digital Growth
-- SEO
-- Competitor Analysis
-- Marketing Roadmapping
-
-Through Technopath, the goal is to combine technology, strategic marketing, creativity, and data-driven thinking to build stronger digital brands and create measurable growth.
-
-
-
-> what_we_do
-
-
 <div align="center">
 
-🚀 Digital Marketing
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10091B,45:251044,100:7C3AED&text=TECHNOPATH&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Technology%20%7C%20Digital%20Growth%20%7C%20Branding&descAlignY=60&animation=fadeIn" alt="Technopath banner" />
 
-<img src="https://img.shields.io/badge/Digital_Marketing-8B5CF6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Brand_Strategy-A855F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Social_Media-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Content_Strategy-6D28D9?style=for-the-badge" /><br><br>
+### Technology, strategy, and creativity for a stronger digital presence.
 
-💻 Technology
-
-<img src="https://img.shields.io/badge/Technology_Education-8B5CF6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Networking-A855F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Cybersecurity-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Web_Technologies-6D28D9?style=for-the-badge" /><br><br>
-
-📈 Growth
-
-<img src="https://img.shields.io/badge/SEO-8B5CF6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Analytics-A855F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Campaign_Management-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Digital_Growth-6D28D9?style=for-the-badge" /></div>
-
-> skills
-
-<div align="center">🌐 Digital & Web
-
-<img src="https://skillicons.dev/icons?i=wordpress,html,css,js,php,git,github,vscode&theme=dark" /><br><br>
-
-🎨 Creative & Design
-
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,pr&theme=dark" /><br><br>
-
-🛠️ Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=notion,github,git,vscode,vercel&theme=dark" /></div>
-
-🌐 Socials
-
-<div align="center"><a href="https://www.instagram.com/technopath_ir">
-<img src="https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white" />
-</a><a href="https://t.me/technopathir">
-<img src="https://img.shields.io/badge/Telegram-8B5CF6?style=for-the-badge&logo=telegram&logoColor=white" />
-</a><a href="https://youtu.be/6x32UI9ZvhI">
-<img src="https://img.shields.io/badge/YouTube-8B5CF6?style=for-the-badge&logo=youtube&logoColor=white" />
-</a><a href="https://www.aparat.com/technopath_ir">
-<img src="https://img.shields.io/badge/Aparat-8B5CF6?style=for-the-badge&logoColor=white" />
-</a><a href="https://rubika.ir/technopath__ir">
-<img src="https://img.shields.io/badge/Rubika-8B5CF6?style=for-the-badge&logoColor=white" />
-</a><a href="https://technoopath.ir/">
-<img src="https://img.shields.io/badge/Website-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a></div>
-
-> philosophy
-
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1033,50:4C1D95,100:7C3AED&height=180&text=BUILD%20WITH%20PURPOSE&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Strategy%20%7C%20Technology%20%7C%20Creativity%20%7C%20Growth&descAlignY=65&descSize=16" /><br><br>
-
-<table>
-<tr><td align="center" width="25%">🎯
-
-STRATEGY
-
-Clear Goals
-Smart Decisions
-Long-Term Vision
-
-</td><td align="center" width="25%">💻
-
-TECHNOLOGY
-
-Build
-Experiment
-Innovate
-
-</td><td align="center" width="25%">🎨
-
-CREATIVITY
-
-Ideas
-Content
-Branding
-
-</td><td align="center" width="25%">📈
-
-GROWTH
-
-Measure
-Optimize
-Scale
-
-</td></tr>
-</table><br>We don't just create content.
-
-We build systems designed to grow.
-
-<br>STRATEGY × TECHNOLOGY × CREATIVITY × DATA
-
-<br><br>
-
-→ Turning ideas into digital experiences.
-
-→ Turning digital experiences into growth.
+[![Website](https://img.shields.io/badge/Website-technoopath.ir-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://technoopath.ir/)
+[![Instagram](https://img.shields.io/badge/Instagram-technopath__ir-7C3AED?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/technopath_ir)
+[![GitHub followers](https://img.shields.io/github/followers/technopathir?style=for-the-badge&logo=github&label=Followers&color=251044)](https://github.com/technopathir?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=technopathir&style=for-the-badge&label=Profile%20views&color=7C3AED)](https://github.com/technopathir)
 
 </div>
 
+---
+
+## About Technopath
+
+**Technopath** works at the intersection of technology, digital marketing, and branding. Our goal is to help businesses and personal brands build a clearer, more effective digital presence through thoughtful strategy, useful content, and practical technology.
+
+We believe sustainable digital growth comes from connecting several disciplines:
+
+- **Strategy** — clear goals, audience understanding, and informed decisions.
+- **Technology** — useful tools, technical knowledge, and practical solutions.
+- **Content** — educational and purposeful communication across digital platforms.
+- **Measurement** — reviewing results and improving the work over time.
+
+## What we focus on
+
+| Area | Focus |
+| --- | --- |
+| Digital Marketing | Digital strategy, social media marketing, and campaign planning |
+| Branding | Brand positioning, identity, and consistent communication |
+| Content Strategy | Content planning, educational resources, and platform-specific content |
+| SEO | Search intent, content optimization, and performance tracking |
+| Technology Education | Making technical topics easier to understand |
+| Technical Projects | Exploring and documenting practical tools and concepts |
+
+## Featured repositories
+
+A selection of public work and documentation from Technopath:
+
+- [Computer Learning Guide](https://github.com/technopathir/computer-learning-guide) — research and documentation around a computer-learning resource.
+- [SEO Marketing Playbook](https://github.com/technopathir/Seo-marketing-playbook) — material related to SEO and digital marketing.
+- [Explore all repositories](https://github.com/technopathir?tab=repositories) — browse the public projects and resources.
+
+## Current direction
+
+We are developing and organizing resources around:
+
+- Digital marketing and brand strategy
+- Search engine optimization and content planning
+- Technology education
+- Networking and cybersecurity learning content
+- Practical technical projects and documentation
+
+This profile will evolve as projects become available. We aim to keep each repository understandable, documented, and useful to the people exploring or contributing to it.
+
+## Founder
+
+**Mobina Karimi** — Founder & Manager of Technopath.
+
+Her work combines digital marketing, branding, content strategy, campaign management, SEO, and technology. The aim is to bring creative and technical thinking together in practical digital projects.
+
+## Platforms
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/technopath_ir)
+[![Telegram](https://img.shields.io/badge/Telegram-8B5CF6?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/technopathir)
+[![YouTube](https://img.shields.io/badge/YouTube-8B5CF6?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/6x32UI9ZvhI)
+[![Aparat](https://img.shields.io/badge/Aparat-8B5CF6?style=for-the-badge)](https://www.aparat.com/technopath_ir)
+[![Rubika](https://img.shields.io/badge/Rubika-8B5CF6?style=for-the-badge)](https://rubika.ir/technopath__ir)
+[![Website](https://img.shields.io/badge/Website-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://technoopath.ir/)
+
+</div>
+
+## Our approach
+
+<div align="center">
+
+**LEARN · PLAN · BUILD · MEASURE · IMPROVE**
+
+We value clear thinking, useful work, and continuous improvement.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:251044,50:4C1D95,100:7C3AED&height=100&section=footer&text=BUILD%20WITH%20PURPOSE&fontSize=28&fontColor=FFFFFF&fontAlignY=55" alt="Build with purpose" />
+
+</div>
